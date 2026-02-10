@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Proyecto Final - JavaScript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Proyecto Final - Módulo 2</h1>
+      <nav>
+        <a href="#calculadora">Calculadora</a>
+        <a href="#tareas">Lista de Tareas</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Calculadora -->
+      <section id="calculadora">
+        <h2>Calculadora Básica</h2>
+        <input type="number" id="num1" placeholder="Número 1" />
+        <input type="number" id="num2" placeholder="Número 2" />
+
+        <div class="botones">
+          <button onclick="calcular('+')">+</button>
+          <button onclick="calcular('-')">-</button>
+          <button onclick="calcular('*')">*</button>
+          <button onclick="calcular('/')">/</button>
+        </div>
+
+        <p>Resultado: <span id="resultado">0</span></p>
+      </section>
+
+      <!-- Lista de tareas -->
+      <section id="tareas">
+        <h2>Lista de Tareas</h2>
+        <input type="text" id="nuevaTarea" placeholder="Nueva tarea" />
+        <button id="agregar">Agregar</button>
+
+        <ul id="listaTareas"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Introducción a JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
